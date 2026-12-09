@@ -1,3 +1,6 @@
+# NOTE
+Further development of this custom card was taken over by [arboeh](https://github.com/arboeh) in his own fork: [arboeh/rotary_knob_card](https://github.com/arboeh/rotary_knob_card)
+
 # Rotary Knob Card for Home Assistant
 
 A beautiful, tactile rotary knob dashboard card that controls an `input_select` entity. 
